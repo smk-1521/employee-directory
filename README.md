@@ -13,6 +13,13 @@ A Laravel API and a Flutter app that list every employee and highlight, in green
 
 ![App screenshot](docs/screenshot.png)
 
+## Try it without setting anything up
+
+- **Live API:** https://employee-directory-api-rnez.onrender.com/api/employees
+- **Android APK:** [Releases → v1.0.0](https://github.com/smk-1521/employee-directory/releases/tag/v1.0.0)
+
+The API runs on Render's free tier, so the first request after a quiet period can take up to a minute while the server wakes up. The SQLite database is recreated and seeded on every start, with joining dates relative to that day, so the 5-year boundary examples stay correct. Deployment uses `backend/Dockerfile` and `backend/docker/start.sh`.
+
 ## Requirements
 
 - PHP 8.2 or newer with the `pdo_sqlite` extension (included in XAMPP)
